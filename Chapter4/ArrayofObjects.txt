@@ -1,0 +1,30 @@
+I. Mục đích của Array of Objects trong Java
+1. Quản lý nhiều đối tượng cùng lúc
+Cho phép lưu trữ và thao tác với nhiều đối tượng cùng kiểu dữ liệu trong một cấu 
+trúc duy nhất.
+
+2. Xử lý dữ liệu hàng loạt
+Dễ dàng duyệt qua và xử lý tất cả đối tượng trong mảng.
+
+II. Ý nghĩa của Array of Objects
+1. Tổ chức dữ liệu có cấu trúc
+Nhóm các đối tượng có liên quan với nhau thành một tập hợp.
+
+2. Tiết kiệm bộ nhớ và tài nguyên
+Quản lý bộ nhớ hiệu quả hơn so với nhiều biến riêng lẻ.
+
+3. Dễ dàng mở rộng
+Có thể thay đổi kích thước linh hoạt (với ArrayList) khi số lượng đối tượng thay đổi.
+
+Bài tập
+Mức độ: Khó (Quản lý mảng động và Thuật toán)
+1 Quản lý Kho hàng (Inventory)
+Xây dựng hệ thống quản lý kho với lớp Item (id, name, quantity).
+Viết hàm addItem: Nếu ID đã tồn tại, cộng dồn quantity. Nếu chưa, thêm mới vào ô trống.
+Viết hàm checkOut: Giảm quantity khi xuất kho (báo lỗi nếu không đủ hàng).
+
+2 Hệ thống mượn đồ (Tool)
+Tạo lớp Tool (id, name, isAvailable).
+Viết hàm borrowTool(id): Chuyển isAvailable thành false.
+Viết hàm returnTool(id): Chuyển isAvailable thành true.
+Sau mỗi thao tác, in ra danh sách các dụng cụ đang ở trạng thái "Sẵn sàng" (Available).
